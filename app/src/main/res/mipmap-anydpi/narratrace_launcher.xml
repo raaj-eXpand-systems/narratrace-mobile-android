@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The approved monogram and gradient are flattened together in the 72 dp viewport. -->
+    <background android:drawable="@drawable/narratrace_launcher" />
+    <foreground android:drawable="@android:color/transparent" />
+</adaptive-icon>
